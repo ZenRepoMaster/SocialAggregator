@@ -145,3 +145,7 @@ export class IngestionProcessor extends WorkerHost {
     this.logger.log(`Job ${job.id} completed`);
   }
 }
+
+// Ingestion worker constants
+// INGESTION_BATCH_SIZE — posts fetched per API call per provider
+// INGESTION_RETRY_ATTEMPTS — max retries before dead-letter queue
