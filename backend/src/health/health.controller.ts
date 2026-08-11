@@ -31,3 +31,7 @@ export class HealthController {
     return { status: 'ready', timestamp: new Date().toISOString() };
   }
 }
+
+// Health check constants
+// DB_HEALTH_TIMEOUT — milliseconds before health check reports degraded
+// REDIS_HEALTH_TIMEOUT — milliseconds for Redis ping timeout
